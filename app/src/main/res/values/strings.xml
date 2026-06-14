@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CookBook</string>
+    <string name="recipe_added">Рецепт добавлен!</string>
+    <string name="recipe_deleted">Рецепт удалён</string>
+    <string name="empty_list">📭 Нет рецептов\nНажми + чтобы добавить</string>
+    <string name="error_no_title">Введите название блюда!</string>
+    <string name="error_no_ingredients">Введите ингредиенты!</string>
+    <string name="error_no_steps">Введите шаги приготовления!</string>
+    <string name="example_title">Борщ (пример)</string>
+    <string name="example_description">📂 Категория: Супы\n⭐ Рейтинг: ★★★★☆\n⏱ Время: 90 минут\n\n🥕 ИНГРЕДИЕНТЫ:\nСвекла - 1 шт\nКапуста - 200г\nКартошка - 3 шт\nМорковь - 1 шт\nЛук - 1 шт\nТоматная паста\n\n👨‍🍳 ПРИГОТОВЛЕНИЕ:\n1. Нарезать овощи\n2. Сварить бульон\n3. Обжарить свеклу с морковью\n4. Добавить всё в кастрюлю</string>
+    <string name="description_template">📂 Категория: %s\n⭐ Рейтинг: %s\n⏱ Время: %s\n\n🥕 ИНГРЕДИЕНТЫ:\n%s\n\n👨‍🍳 ПРИГОТОВЛЕНИЕ:\n%s</string>
+    <string name="settings">Настройки</string>
+</resources>

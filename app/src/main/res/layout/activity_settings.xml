@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:paddingTop="25dp"
+        android:background="@color/primary_orange"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/settingsTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚙️ Настройки"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_marginBottom="30dp" />
+
+            <TextView
+                android:id="@+id/themeLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🎨 Готовые темы"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp" />
+
+            <RadioGroup
+                android:id="@+id/themeRadioGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp">
+
+                <RadioButton
+                    android:id="@+id/themeOrange"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🍅 Оранжевая"
+                    android:textColor="@color/black"
+                    android:padding="12dp" />
+
+                <RadioButton
+                    android:id="@+id/themeGreen"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🌿 Зелёная"
+                    android:textColor="@color/black"
+                    android:padding="12dp" />
+
+                <RadioButton
+                    android:id="@+id/themeBurgundy"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🍇 Бордовая"
+                    android:textColor="@color/black"
+                    android:padding="12dp" />
+
+                <RadioButton
+                    android:id="@+id/themeCustom"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🎨 Пользовательская"
+                    android:textColor="@color/black"
+                    android:padding="12dp" />
+
+            </RadioGroup>
+
+            <LinearLayout
+                android:id="@+id/customColorLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🎨 Основной цвет"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/black"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="20dp">
+
+                    <Button
+                        android:id="@+id/colorPickerButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Выбрать цвет"
+                        android:layout_marginEnd="8dp"
+                        android:backgroundTint="@color/primary_orange"
+                        android:textColor="@android:color/white" />
+
+                    <View
+                        android:id="@+id/colorPreview"
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:background="@color/primary_orange" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/textSizeLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📏 Размер текста"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp" />
+
+            <SeekBar
+                android:id="@+id/textSizeSeekBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="30"
+                android:progress="16"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:id="@+id/textSizePreview"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Заголовок (размер: 20)\nОбычный текст (размер: 16)\nМелкий текст (размер: 14)"
+                android:textSize="16sp"
+                android:textColor="@color/black"
+                android:layout_marginBottom="30dp"
+                android:lineSpacingExtra="4dp" />
+
+            <TextView
+                android:id="@+id/extraLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🔧 Дополнительно"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp" />
+
+            <CheckBox
+                android:id="@+id/compactModeCheckbox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Компактный режим (меньше отступов)"
+                android:textColor="@color/black"
+                android:padding="12dp"
+                android:layout_marginBottom="30dp" />
+
+            <Button
+                android:id="@+id/saveSettingsButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="💾 СОХРАНИТЬ НАСТРОЙКИ"
+                android:textSize="16sp"
+                android:padding="16dp"
+                android:backgroundTint="@color/primary_orange"
+                android:textColor="@android:color/white" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>
